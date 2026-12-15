@@ -4,7 +4,7 @@
 **License:** GPLv2 or later  
 **Author:** shokun0803  
 **Requires:** WordPress 6.3+  
-**Tested up to:** WordPress 7.0  
+**Tested up to:** WordPress 7.2  
 
 WordPressでサウンドノベル・ビジュアルノベルゲームを作成・公開できる包括的なプラグインです。「弟切草」や「かまいたちの夜」のような分岐型ノベルゲームを簡単に作成できます。
 
